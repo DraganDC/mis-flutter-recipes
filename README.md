@@ -9,3 +9,4 @@ A Flutter mobile app for browsing recipes by category, using data from [TheMealD
 | <img src="docs/screenshots/categories.png" width="250" alt="Categories screen with a search field and a list of food categories"> | <img src="docs/screenshots/meals.png" width="250" alt="Meals screen showing a grid of chicken dishes"> | <img src="docs/screenshots/recipe.png" width="250" alt="Recipe screen for Teriyaki Chicken Casserole with its ingredients"> |
 | Browse and search all food categories. | View and search the meals in a category. | See the photo, video link, ingredients and instructions. |
 # mis-flutter-recipes
+# mis-flutter-recipes
