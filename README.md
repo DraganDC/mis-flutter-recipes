@@ -10,3 +10,4 @@ A Flutter mobile app for browsing recipes by category, using data from [TheMealD
 | Browse and search all food categories. | View and search the meals in a category. | See the photo, video link, ingredients and instructions. |
 # mis-flutter-recipes
 # mis-flutter-recipes
+# mis-flutter-recipes
